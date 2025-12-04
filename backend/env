@@ -1,0 +1,28 @@
+# Database Configuration
+DB_HOST=localhost
+DB_PORT=3306
+DB_NAME=kidslock
+DB_USER=root
+DB_PASSWORD=
+
+# JWT Configuration
+JWT_SECRET=kidslock-secret-key-2024
+JWT_EXPIRES_IN=24h
+
+# SpeedSMS Configuration
+SPEEDSMS_API_TOKEN=L5CSaUvyf9gW38qz7HPnCZLUjASwft-J
+
+# Server Configuration
+PORT=7000
+NODE_ENV=development
+FRONTEND_URL=http://localhost:5173
+
+# Encryption Key (for password encryption)
+ENCRYPTION_KEY=kidlock_key_2024
+
+# VNPay Configuration
+VNP_TMN_CODE=DHXDTEST
+VNP_HASH_SECRET=00N0EYXHIRGRWYSVYU2J5YJQFKINETWE
+VNP_URL=https://sandbox.vnpayment.vn/paymentv2/vpcpay.html
+VNP_RETURN_URL=http://localhost:7000/api/payment/vnpay-return
+VNP_IPN_URL=http://localhost:7000/api/payment/vnpay-ipn
